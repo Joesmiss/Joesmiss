@@ -1,48 +1,107 @@
-# Hi, I’m Joseph Ogbenna 
-Data Analyst | Marketing Analytics Enthusiast | Python, SQL, Alteryx & PowerBI Specialist 
 
-Welcome to my GitHub! I build data-driven solutions to uncover insights, optimize marketing strategies, and help businesses make informed decisions.  
+<div align="center">
 
----
+# JOSEPH OGBENNA
 
-## About Me
-- Experienced in **email marketing analytics, SQL, Python, and data visualization**  
-- Passionate about turning raw data into actionable insights  
-- Skilled in analyzing customer behavior, churn, engagement, and sales performance  
-- Currently exploring **AI, machine learning, and advanced marketing analytics**  
-- 🇳🇬 Based in Nigeria, aiming to contribute globally  
+### Data Analyst | Business Intelligence Analyst
 
----
+**Turning Data Into Insights. Transforming Insights Into Business Decisions.**
 
-## Skills
-**Languages & Tools:**  
-Python | SQL | Pandas | NumPy | Matplotlib | Seaborn | Power BI | Tableau | Excel | Git  
+I help businesses make better decisions by transforming raw data into meaningful insights, interactive dashboards, and actionable business intelligence.
 
-**Data Analytics & Marketing:**  
-Customer segmentation | Churn analysis | Campaign performance | KPI tracking | Data cleaning & visualization  
+[LinkedIn](https://www.linkedin.com/in/joe-ogbenna) · [GitHub](https://github.com/Joesmiss)
+
+</div>
 
 ---
 
-## Featured Projects
-Here are a few of my key projects. Others are in progress:
+## ABOUT ME
 
-1. **[Menria – Email Marketing Churn & Engagement Analysis](https://github.com/joesmiss/Menria-Email-Marketing-Churn-Analysis)**  
-   - Analyzed email campaign data to reduce unsubscribe rates and improve customer engagement using Python & SQL.  
+I'm a Data & BI Analyst with experience spanning business operations, customer analytics, marketing performance analysis, and business intelligence.
 
-2. **[Rod Ltd – Sales Performance Analysis](https://github.com/joesmiss/Rod-Ltd-Sales-Performance-Analysis)**  
-   - Evaluated sales trends, identified top-performing products, and provided actionable insights for decision-making.  
+My work focuses on translating complex business data into clear insights that support performance monitoring, operational efficiency, and strategic decision-making.
 
-3. **[IIM Skills – Marketing Analytics Dashboard](https://github.com/joesmiss/IIM-Skills-Marketing-Analytics-Dashboard)**  
-   - Built an interactive marketing analytics dashboard using Power BI to track KPIs and campaign ROI.  
+- Building interactive dashboards and business intelligence solutions.
+- Cleaning, transforming, and analysing structured datasets.
+- Investigating business performance, customer behaviour, and operational trends.
+- Translating analytical findings into practical business recommendations.
+- Continuously developing my technical capabilities in data analytics and automation.
 
-*(More projects are in progress in my repositories!)*  
+## TECHNICAL TOOLKIT
+
+| Area | Technologies |
+|---|---|
+| Data Analysis | Python, Pandas, NumPy |
+| Querying | SQL |
+| Business Intelligence | Power BI, DAX |
+| Data Preparation | Excel, Power Query |
+| Visualization | Matplotlib, Seaborn |
+| Workflow | Git, GitHub, Jupyter Notebook |
+
+## FEATURED PROJECTS
+
+### 01. Business & Sales Analytics
+
+**Rod Ltd — Sales Performance Analysis**
+
+Analysed sales data to identify revenue trends, product performance, and business growth opportunities.
+
+Tools: Excel
+
+[Explore Project](https://github.com/Joesmiss/Rod-Ltd-Sales-Performance-Analysis)
 
 ---
 
-## Connect with Me
-- LinkedIn: [linkedin.com/in/joe-ogbenna](https://www.linkedin.com/in/joseph-ogbenna)  
+### 02. Customer & Marketing Analytics
+
+**Menria — Email Marketing Churn Analysis**
+
+Investigated email engagement and customer churn patterns to identify opportunities for improving retention and campaign performance.
+
+Tools: Python, SQL
+
+[Explore Project](https://github.com/Joesmiss/Menria-Email-Marketing-Churn-Analysis)
 
 ---
 
-## Fun Fact
-I love turning messy datasets into meaningful stories that drive business growth! 
+### 03. Marketing Performance & BI
+
+**Marketing Analytics Dashboard**
+
+Developed a Power BI dashboard to analyse Google Ads performance, monitor marketing KPIs, and support campaign evaluation.
+
+Tools: Excel, SQL, Power BI
+
+[Explore Project](https://github.com/Joesmiss/IIM-Skills-Marketing-Analytics-Dashboard)
+
+---
+
+## WHAT I BRING TO THE TABLE
+
+- Analytical thinking and problem-solving.
+- Business performance monitoring.
+- Data storytelling and visualization.
+- Reporting automation and process improvement.
+- Customer and marketing performance analysis.
+
+## CURRENT LEARNING FOCUS
+
+- Advanced SQL and analytical querying.
+- Python for exploratory data analysis and automation.
+- Advanced Power BI and DAX.
+- Cloud technologies and modern data analytics workflows.
+
+## LET'S CONNECT
+
+I'm interested in opportunities where data, business intelligence, and analytical thinking can create measurable business value.
+
+- **LinkedIn:** [Connect with me](https://www.linkedin.com/in/joe-ogbenna)
+- **GitHub:** [Explore my repositories](https://github.com/Joesmiss)
+
+---
+
+<div align="center">
+
+*Turning data into clarity. Turning insights into impact.*
+
+</div>
