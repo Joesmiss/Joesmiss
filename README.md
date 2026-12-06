@@ -33,7 +33,7 @@ My work focuses on translating complex business data into clear insights that su
 |---|---|
 | Data Analysis | Python, Pandas, NumPy |
 | Querying | SQL |
-| Business Intelligence | Power BI, DAX |
+| Business Intelligence | Power BI, DAX, Tableau |
 | Data Preparation | Excel, Power Query |
 | Visualization | Matplotlib, Seaborn |
 | Workflow | Git, GitHub, Jupyter Notebook |
@@ -87,8 +87,8 @@ Tools: Excel, SQL, Power BI
 ## CURRENT LEARNING FOCUS
 
 - Advanced SQL and analytical querying.
-- Python for exploratory data analysis and automation.
-- Advanced Power BI and DAX.
+- Python for automation.
+- Advanced DAX.
 - Cloud technologies and modern data analytics workflows.
 
 ## LET'S CONNECT
