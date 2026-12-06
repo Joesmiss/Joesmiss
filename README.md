@@ -1,5 +1,4 @@
-
-<div align="center">
+ <div align="center">
 
 # JOSEPH OGBENNA
 
@@ -9,7 +8,7 @@
 
 I help businesses make better decisions by transforming raw data into meaningful insights, interactive dashboards, and actionable business intelligence.
 
-[LinkedIn](https://www.linkedin.com/in/joe-ogbenna) · [GitHub](https://github.com/Joesmiss)
+[Portfolio Website](https://joesmiss.github.io/) · [LinkedIn](https://www.linkedin.com/in/joe-ogbenna) · [GitHub](https://github.com/Joesmiss)
 
 </div>
 
@@ -40,37 +39,49 @@ My work focuses on translating complex business data into clear insights that su
 
 ## FEATURED PROJECTS
 
-### 01. Business & Sales Analytics
+### 01. Joint Venture Operations & Financial Performance
+
+**NNPC NUIMS JV — Power BI Dashboard**
+
+Developed a two-page interactive Power BI dashboard covering operational performance and cost and financial reporting. The dashboard provides insights into production performance, operational downtime, budget utilisation, and financial costs.
+
+**Tools:** Power BI, Power Query, DAX
+
+[Explore Project](https://github.com/Joesmiss/nnpc-nuims-jv-power-bi-dashboard) · [View Portfolio](https://joesmiss.github.io/)
+
+---
+
+### 02. Business & Sales Analytics
 
 **Rod Ltd — Sales Performance Analysis**
 
 Analysed sales data to identify revenue trends, product performance, and business growth opportunities.
 
-Tools: Excel
+**Tools:** Excel
 
 [Explore Project](https://github.com/Joesmiss/Rod-Ltd-Sales-Performance-Analysis)
 
 ---
 
-### 02. Customer & Marketing Analytics
+### 03. Customer & Marketing Analytics
 
 **Menria — Email Marketing Churn Analysis**
 
 Investigated email engagement and customer churn patterns to identify opportunities for improving retention and campaign performance.
 
-Tools: Python, SQL
+**Tools:** Python, SQL
 
 [Explore Project](https://github.com/Joesmiss/Menria-Email-Marketing-Churn-Analysis)
 
 ---
 
-### 03. Marketing Performance & BI
+### 04. Marketing Performance & BI
 
 **Marketing Analytics Dashboard**
 
 Developed a Power BI dashboard to analyse Google Ads performance, monitor marketing KPIs, and support campaign evaluation.
 
-Tools: Excel, SQL, Power BI
+**Tools:** Excel, SQL, Power BI
 
 [Explore Project](https://github.com/Joesmiss/IIM-Skills-Marketing-Analytics-Dashboard)
 
@@ -95,6 +106,7 @@ Tools: Excel, SQL, Power BI
 
 I'm interested in opportunities where data, business intelligence, and analytical thinking can create measurable business value.
 
+- **Portfolio:** [Explore my Data Analytics Portfolio](https://joesmiss.github.io/)
 - **LinkedIn:** [Connect with me](https://www.linkedin.com/in/joe-ogbenna)
 - **GitHub:** [Explore my repositories](https://github.com/Joesmiss)
 
