@@ -8,7 +8,7 @@
 
 I help businesses make better decisions by transforming raw data into meaningful insights, interactive dashboards, and actionable business intelligence.
 
-[Portfolio Website](https://joesmiss.github.io/) · [LinkedIn](https://www.linkedin.com/in/joe-ogbenna) · [GitHub](https://github.com/Joesmiss?tab=repositories)
+[Portfolio Website](https://joesmiss.github.io/) · [LinkedIn](https://www.linkedin.com/in/joseph-ogbenna/) · [GitHub](https://github.com/Joesmiss?tab=repositories)
 
 </div>
 
